@@ -1,0 +1,124 @@
+.report-card {
+  background: white;
+  border: 1px solid var(--color-border);
+  border-radius: 0.5rem;
+  padding: 1.5rem;
+  box-shadow: var(--shadow-sm);
+  transition: all 0.3s ease;
+  display: flex;
+  flex-direction: column;
+  gap: 1rem;
+  height: 100%;
+}
+
+.report-card:hover {
+  transform: translateY(-4px);
+  box-shadow: var(--shadow-md);
+  border-color: var(--color-primary);
+}
+
+.report-card__header {
+  display: flex;
+  align-items: flex-start;
+  gap: 1rem;
+}
+
+.report-card__icon {
+  font-size: 2rem;
+  flex-shrink: 0;
+}
+
+.report-card__title-section {
+  flex: 1;
+  min-width: 0;
+}
+
+.report-card__title {
+  margin: 0 0 0.3rem 0;
+  font-size: 1.125rem;
+  font-weight: 600;
+  color: var(--color-dark);
+  word-break: break-word;
+}
+
+.report-card__category {
+  display: inline-block;
+  background-color: #e0f2fe;
+  color: #0369a1;
+  padding: 0.25rem 0.6rem;
+  border-radius: 0.25rem;
+  font-size: 0.75rem;
+  font-weight: 500;
+  text-transform: uppercase;
+  letter-spacing: 0.5px;
+}
+
+.report-card__trend {
+  font-size: 1.5rem;
+  flex-shrink: 0;
+}
+
+.report-card__description {
+  margin: 0;
+  font-size: 0.875rem;
+  color: var(--color-text);
+  line-height: 1.5;
+  flex-grow: 1;
+}
+
+.report-card__footer {
+  display: flex;
+  flex-direction: column;
+  gap: 0.8rem;
+  padding-top: 1rem;
+  border-top: 1px solid var(--color-border);
+}
+
+.report-card__meta {
+  display: flex;
+  flex-direction: column;
+  gap: 0.3rem;
+  font-size: 0.75rem;
+  color: var(--color-secondary);
+}
+
+.report-card__datapoints {
+  font-weight: 500;
+}
+
+.report-card__date {
+  font-style: italic;
+}
+
+.report-card__action {
+  padding: 0.6rem 1.2rem;
+  background-color: var(--color-primary);
+  color: white;
+  border: none;
+  border-radius: 0.375rem;
+  font-size: 0.875rem;
+  font-weight: 500;
+  cursor: pointer;
+  transition: all 0.2s ease;
+  align-self: flex-start;
+}
+
+.report-card__action:hover {
+  background-color: #2563eb;
+  transform: translateY(-2px);
+  box-shadow: 0 4px 6px rgba(59, 130, 246, 0.3);
+}
+
+.report-card__action:active {
+  transform: translateY(0);
+}
+
+@media (max-width: 768px) {
+  .report-card__title {
+    font-size: 1rem;
+  }
+
+  .report-card {
+    padding: 1rem;
+  }
+}

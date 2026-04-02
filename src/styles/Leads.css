@@ -1,0 +1,27 @@
+/* Leads Page */
+
+.leads__info {
+  padding: 1rem 0;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.leads__count {
+  margin: 0;
+  font-size: 0.9rem;
+  color: var(--color-text);
+  font-weight: 500;
+}
+
+/* Responsive */
+
+@media (max-width: 768px) {
+  .leads__info {
+    padding: 0.75rem 0;
+  }
+
+  .leads__count {
+    font-size: 0.85rem;
+  }
+}

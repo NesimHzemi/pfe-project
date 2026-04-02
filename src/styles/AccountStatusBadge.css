@@ -1,0 +1,30 @@
+/* Account Status Badge Component */
+
+.account-status-badge {
+  display: inline-block;
+  padding: 0.4rem 0.8rem;
+  border-radius: var(--radius-md);
+  font-size: 0.8rem;
+  font-weight: 600;
+  white-space: nowrap;
+}
+
+.account-status-badge--blue {
+  background-color: rgba(25, 118, 210, 0.1);
+  color: #1976d2;
+}
+
+.account-status-badge--green {
+  background-color: rgba(46, 125, 50, 0.1);
+  color: var(--color-success);
+}
+
+.account-status-badge--yellow {
+  background-color: rgba(245, 124, 0, 0.1);
+  color: #f57c00;
+}
+
+.account-status-badge--gray {
+  background-color: rgba(97, 97, 97, 0.1);
+  color: #616161;
+}

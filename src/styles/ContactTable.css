@@ -1,0 +1,238 @@
+/* Contact Table Container */
+
+.contact-table-container {
+  background-color: var(--color-bg);
+  border: 1px solid var(--color-border);
+  border-radius: var(--radius-lg);
+  overflow: hidden;
+  box-shadow: var(--shadow-sm);
+}
+
+/* Contact Table */
+
+.contact-table {
+  width: 100%;
+  border-collapse: collapse;
+  font-size: 0.9rem;
+}
+
+/* Table Head */
+
+.contact-table__head {
+  background-color: var(--color-bg-secondary);
+  border-bottom: 2px solid var(--color-border);
+}
+
+.contact-table__header {
+  padding: 1rem;
+  text-align: left;
+  font-weight: 600;
+  color: var(--color-text-dark);
+  font-size: 0.85rem;
+  text-transform: uppercase;
+  letter-spacing: 0.5px;
+  white-space: nowrap;
+}
+
+.contact-table__header--actions {
+  text-align: center;
+  width: 120px;
+}
+
+/* Table Body */
+
+.contact-table__body {
+  display: table-row-group;
+}
+
+.contact-table__row {
+  border-bottom: 1px solid var(--color-border);
+  transition: all var(--transition-fast);
+}
+
+.contact-table__row:hover {
+  background-color: var(--color-bg-secondary);
+}
+
+.contact-table__row:last-child {
+  border-bottom: none;
+}
+
+/* Table Cell */
+
+.contact-table__cell {
+  padding: 1rem;
+  color: var(--color-text);
+  vertical-align: middle;
+}
+
+.contact-table__cell--name {
+  font-weight: 600;
+}
+
+.contact-table__cell--email,
+.contact-table__cell--phone {
+  color: var(--color-primary);
+  text-decoration: none;
+}
+
+.contact-table__cell--date {
+  font-size: 0.85rem;
+  color: var(--color-text-light);
+}
+
+.contact-table__cell--activity {
+  font-size: 0.85rem;
+  font-weight: 500;
+}
+
+.contact-table__cell--actions {
+  text-align: center;
+  width: 120px;
+}
+
+/* Links */
+
+.contact-table__link {
+  color: var(--color-primary);
+  text-decoration: none;
+  font-weight: 600;
+  transition: color var(--transition-fast);
+}
+
+.contact-table__link:hover {
+  color: var(--color-primary-hover);
+  text-decoration: underline;
+}
+
+.contact-table__email-link,
+.contact-table__phone-link {
+  color: var(--color-primary);
+  text-decoration: none;
+  transition: color var(--transition-fast);
+  word-break: break-word;
+}
+
+.contact-table__email-link:hover,
+.contact-table__phone-link:hover {
+  color: var(--color-primary-hover);
+  text-decoration: underline;
+}
+
+/* Action Buttons */
+
+.contact-table__actions {
+  display: flex;
+  gap: 0.5rem;
+  justify-content: center;
+  align-items: center;
+}
+
+.contact-table__action-btn {
+  width: 32px;
+  height: 32px;
+  padding: 0;
+  border: none;
+  background-color: var(--color-primary-light);
+  border-radius: var(--radius-md);
+  cursor: pointer;
+  font-size: 1rem;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  transition: all var(--transition-fast);
+  color: var(--color-primary);
+}
+
+.contact-table__action-btn:hover {
+  background-color: var(--color-primary);
+  color: white;
+  transform: scale(1.15);
+}
+
+.contact-table__action-btn--view {
+  background-color: rgba(25, 118, 210, 0.1);
+  color: #1976d2;
+}
+
+.contact-table__action-btn--view:hover {
+  background-color: #1976d2;
+  color: white;
+}
+
+.contact-table__action-btn--edit {
+  background-color: rgba(245, 124, 0, 0.1);
+  color: #f57c00;
+}
+
+.contact-table__action-btn--edit:hover {
+  background-color: #f57c00;
+  color: white;
+}
+
+.contact-table__action-btn--delete {
+  background-color: rgba(211, 47, 47, 0.1);
+  color: var(--color-error);
+}
+
+.contact-table__action-btn--delete:hover {
+  background-color: var(--color-error);
+  color: white;
+}
+
+/* Empty State */
+
+.contact-table__empty {
+  padding: 3rem 2rem;
+  text-align: center;
+  background-color: var(--color-bg-secondary);
+}
+
+.contact-table__empty-text {
+  margin: 0;
+  color: var(--color-text-light);
+  font-size: 1rem;
+}
+
+/* Responsive */
+
+@media (max-width: 1200px) {
+  .contact-table {
+    font-size: 0.85rem;
+  }
+
+  .contact-table__header,
+  .contact-table__cell {
+    padding: 0.75rem;
+  }
+
+  .contact-table__header {
+    font-size: 0.75rem;
+  }
+}
+
+@media (max-width: 768px) {
+  .contact-table-container {
+    overflow-x: auto;
+  }
+
+  .contact-table {
+    min-width: 1250px;
+    font-size: 0.8rem;
+  }
+
+  .contact-table__header,
+  .contact-table__cell {
+    padding: 0.65rem;
+  }
+
+  .contact-table__header {
+    font-size: 0.7rem;
+  }
+
+  .contact-table__action-btn {
+    width: 28px;
+    height: 28px;
+    font-size: 0.85rem;
+  }
+}

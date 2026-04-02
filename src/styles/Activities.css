@@ -1,0 +1,10 @@
+.activities-page {
+  padding: 1.5rem;
+}
+
+.activities-result-count {
+  font-size: 0.875rem;
+  color: var(--color-secondary);
+  margin-bottom: 1.5rem;
+  font-weight: 500;
+}

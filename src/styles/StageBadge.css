@@ -1,0 +1,40 @@
+/* Stage Badge Component */
+
+.stage-badge {
+  display: inline-block;
+  padding: 0.4rem 0.8rem;
+  border-radius: var(--radius-md);
+  font-size: 0.8rem;
+  font-weight: 600;
+  white-space: nowrap;
+}
+
+.stage-badge--blue {
+  background-color: rgba(25, 118, 210, 0.1);
+  color: #1976d2;
+}
+
+.stage-badge--cyan {
+  background-color: rgba(0, 172, 193, 0.1);
+  color: #00acc1;
+}
+
+.stage-badge--yellow {
+  background-color: rgba(245, 124, 0, 0.1);
+  color: #f57c00;
+}
+
+.stage-badge--orange {
+  background-color: rgba(251, 140, 0, 0.1);
+  color: #fb8c00;
+}
+
+.stage-badge--green {
+  background-color: rgba(46, 125, 50, 0.1);
+  color: var(--color-success);
+}
+
+.stage-badge--red {
+  background-color: rgba(211, 47, 47, 0.1);
+  color: var(--color-error);
+}

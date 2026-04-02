@@ -1,0 +1,124 @@
+/* Account Summary Cards */
+
+.account-summary {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(240px, 1fr));
+  gap: 1.5rem;
+  margin-bottom: 2rem;
+}
+
+.account-summary__card {
+  background-color: var(--color-bg);
+  border: 1px solid var(--color-border);
+  border-radius: var(--radius-lg);
+  padding: 1.5rem;
+  display: flex;
+  align-items: center;
+  gap: 1rem;
+  transition: all var(--transition-fast);
+  box-shadow: var(--shadow-sm);
+}
+
+.account-summary__card:hover {
+  transform: translateY(-2px);
+  box-shadow: var(--shadow-md);
+  border-color: var(--color-primary);
+}
+
+.account-summary__icon {
+  font-size: 2rem;
+  width: 60px;
+  height: 60px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  border-radius: var(--radius-lg);
+  flex-shrink: 0;
+}
+
+.account-summary__card--total .account-summary__icon {
+  background-color: rgba(25, 118, 210, 0.1);
+}
+
+.account-summary__card--active .account-summary__icon {
+  background-color: rgba(46, 125, 50, 0.1);
+}
+
+.account-summary__card--new .account-summary__icon {
+  background-color: rgba(251, 140, 0, 0.1);
+}
+
+.account-summary__card--inactive .account-summary__icon {
+  background-color: rgba(97, 97, 97, 0.1);
+}
+
+.account-summary__content {
+  display: flex;
+  flex-direction: column;
+  gap: 0.25rem;
+}
+
+.account-summary__label {
+  margin: 0;
+  font-size: 0.85rem;
+  color: var(--color-text-light);
+  font-weight: 500;
+}
+
+.account-summary__value {
+  margin: 0;
+  font-size: 1.75rem;
+  font-weight: 700;
+  color: var(--color-text-dark);
+}
+
+/* Responsive */
+
+@media (max-width: 1200px) {
+  .account-summary {
+    grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+    gap: 1rem;
+    margin-bottom: 1.5rem;
+  }
+
+  .account-summary__card {
+    padding: 1rem;
+  }
+
+  .account-summary__icon {
+    width: 50px;
+    height: 50px;
+    font-size: 1.5rem;
+  }
+
+  .account-summary__value {
+    font-size: 1.5rem;
+  }
+}
+
+@media (max-width: 768px) {
+  .account-summary {
+    grid-template-columns: repeat(2, 1fr);
+    gap: 0.75rem;
+    margin-bottom: 1rem;
+  }
+
+  .account-summary__card {
+    padding: 1rem;
+    flex-direction: column;
+    text-align: center;
+  }
+
+  .account-summary__icon {
+    width: 100%;
+    gap: 0;
+  }
+
+  .account-summary__value {
+    font-size: 1.25rem;
+  }
+
+  .account-summary__label {
+    font-size: 0.75rem;
+  }
+}

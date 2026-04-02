@@ -1,0 +1,39 @@
+/* Dashboard Page Styles */
+
+.dashboard__stats {
+  width: 100%;
+}
+
+.dashboard__content {
+  display: grid;
+  grid-template-columns: 1fr 2fr;
+  gap: 2rem;
+}
+
+.dashboard__sidebar {
+  min-height: 600px;
+}
+
+.dashboard__main {
+  min-height: 600px;
+}
+
+/* Responsive Adjustments */
+
+@media (max-width: 1200px) {
+  .dashboard__content {
+    grid-template-columns: 1fr;
+    gap: 1.5rem;
+  }
+
+  .dashboard__sidebar,
+  .dashboard__main {
+    min-height: auto;
+  }
+}
+
+@media (max-width: 768px) {
+  .dashboard__content {
+    gap: 1rem;
+  }
+}
