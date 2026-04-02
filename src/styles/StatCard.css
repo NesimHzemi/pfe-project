@@ -1,0 +1,183 @@
+/* Stat Cards Grid */
+
+.dashboard__stats {
+  width: 100%;
+}
+
+.dashboard__stats-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(240px, 1fr));
+  gap: 1.5rem;
+  margin-bottom: 2rem;
+}
+
+/* Stat Card Component */
+
+.stat-card {
+  background-color: var(--color-bg);
+  border: 1px solid var(--color-border);
+  border-radius: var(--radius-lg);
+  padding: 1.5rem;
+  transition: all var(--transition-normal);
+  cursor: pointer;
+  position: relative;
+  overflow: hidden;
+}
+
+.stat-card::before {
+  content: '';
+  position: absolute;
+  top: 0;
+  left: 0;
+  right: 0;
+  height: 4px;
+  opacity: 0;
+  transition: opacity var(--transition-normal);
+}
+
+.stat-card:hover {
+  border-color: var(--color-primary);
+  box-shadow: var(--shadow-md);
+  transform: translateY(-4px);
+}
+
+.stat-card:hover::before {
+  opacity: 1;
+}
+
+/* Color Variants */
+.stat-card--blue::before {
+  background: #1976d2;
+}
+
+.stat-card--blue:hover {
+  border-color: #1976d2;
+}
+
+.stat-card--purple::before {
+  background: var(--color-primary);
+}
+
+.stat-card--purple:hover {
+  border-color: var(--color-primary);
+}
+
+.stat-card--green::before {
+  background: var(--color-success);
+}
+
+.stat-card--green:hover {
+  border-color: var(--color-success);
+}
+
+.stat-card--gold::before {
+  background: #f57c00;
+}
+
+.stat-card--gold:hover {
+  border-color: #f57c00;
+}
+
+/* Stat Card Header */
+
+.stat-card__header {
+  display: flex;
+  justify-content: space-between;
+  align-items: flex-start;
+  margin-bottom: 1rem;
+}
+
+.stat-card__icon {
+  font-size: 2rem;
+  display: flex;
+  align-items: center;
+}
+
+.stat-card__change {
+  display: inline-block;
+  padding: 0.4rem 0.8rem;
+  border-radius: var(--radius-md);
+  font-size: 0.8rem;
+  font-weight: 700;
+}
+
+.stat-card__change--positive {
+  background-color: rgba(46, 125, 50, 0.1);
+  color: var(--color-success);
+}
+
+.stat-card__change--negative {
+  background-color: rgba(211, 47, 47, 0.1);
+  color: var(--color-error);
+}
+
+/* Stat Card Body */
+
+.stat-card__body {
+  display: flex;
+  flex-direction: column;
+  gap: 0.5rem;
+}
+
+.stat-card__label {
+  font-size: 0.85rem;
+  color: var(--color-text);
+  margin: 0;
+  font-weight: 500;
+}
+
+.stat-card__value {
+  font-size: 1.75rem;
+  font-weight: 700;
+  color: var(--color-text-dark);
+  margin: 0;
+}
+
+/* Dashboard Content Grid */
+
+.dashboard__content {
+  display: grid;
+  grid-template-columns: 1fr 2fr;
+  gap: 2rem;
+  margin-top: 2rem;
+}
+
+.dashboard__sidebar {
+  min-height: 500px;
+}
+
+.dashboard__main {
+  min-height: 500px;
+}
+
+/* Responsive */
+
+@media (max-width: 1200px) {
+  .dashboard__stats-grid {
+    grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+    gap: 1rem;
+  }
+
+  .dashboard__content {
+    grid-template-columns: 1fr;
+    gap: 1.5rem;
+  }
+}
+
+@media (max-width: 768px) {
+  .dashboard__stats-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .stat-card {
+    padding: 1.25rem;
+  }
+
+  .stat-card__icon {
+    font-size: 1.75rem;
+  }
+
+  .stat-card__value {
+    font-size: 1.5rem;
+  }
+}

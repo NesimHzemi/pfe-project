@@ -1,0 +1,124 @@
+/* Contact Summary Cards */
+
+.contact-summary {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(240px, 1fr));
+  gap: 1.5rem;
+  margin-bottom: 2rem;
+}
+
+.contact-summary__card {
+  background-color: var(--color-bg);
+  border: 1px solid var(--color-border);
+  border-radius: var(--radius-lg);
+  padding: 1.5rem;
+  display: flex;
+  align-items: center;
+  gap: 1rem;
+  transition: all var(--transition-fast);
+  box-shadow: var(--shadow-sm);
+}
+
+.contact-summary__card:hover {
+  transform: translateY(-2px);
+  box-shadow: var(--shadow-md);
+  border-color: var(--color-primary);
+}
+
+.contact-summary__icon {
+  font-size: 2rem;
+  width: 60px;
+  height: 60px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  border-radius: var(--radius-lg);
+  flex-shrink: 0;
+}
+
+.contact-summary__card--total .contact-summary__icon {
+  background-color: rgba(25, 118, 210, 0.1);
+}
+
+.contact-summary__card--active .contact-summary__icon {
+  background-color: rgba(46, 125, 50, 0.1);
+}
+
+.contact-summary__card--deciders .contact-summary__icon {
+  background-color: rgba(123, 31, 162, 0.1);
+}
+
+.contact-summary__card--followup .contact-summary__icon {
+  background-color: rgba(251, 140, 0, 0.1);
+}
+
+.contact-summary__content {
+  display: flex;
+  flex-direction: column;
+  gap: 0.25rem;
+}
+
+.contact-summary__label {
+  margin: 0;
+  font-size: 0.85rem;
+  color: var(--color-text-light);
+  font-weight: 500;
+}
+
+.contact-summary__value {
+  margin: 0;
+  font-size: 1.75rem;
+  font-weight: 700;
+  color: var(--color-text-dark);
+}
+
+/* Responsive */
+
+@media (max-width: 1200px) {
+  .contact-summary {
+    grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+    gap: 1rem;
+    margin-bottom: 1.5rem;
+  }
+
+  .contact-summary__card {
+    padding: 1rem;
+  }
+
+  .contact-summary__icon {
+    width: 50px;
+    height: 50px;
+    font-size: 1.5rem;
+  }
+
+  .contact-summary__value {
+    font-size: 1.5rem;
+  }
+}
+
+@media (max-width: 768px) {
+  .contact-summary {
+    grid-template-columns: repeat(2, 1fr);
+    gap: 0.75rem;
+    margin-bottom: 1rem;
+  }
+
+  .contact-summary__card {
+    padding: 1rem;
+    flex-direction: column;
+    text-align: center;
+  }
+
+  .contact-summary__icon {
+    width: 100%;
+    gap: 0;
+  }
+
+  .contact-summary__value {
+    font-size: 1.25rem;
+  }
+
+  .contact-summary__label {
+    font-size: 0.75rem;
+  }
+}

@@ -1,0 +1,233 @@
+/* Account Table Container */
+
+.account-table-container {
+  background-color: var(--color-bg);
+  border: 1px solid var(--color-border);
+  border-radius: var(--radius-lg);
+  overflow: hidden;
+  box-shadow: var(--shadow-sm);
+}
+
+/* Account Table */
+
+.account-table {
+  width: 100%;
+  border-collapse: collapse;
+  font-size: 0.9rem;
+}
+
+/* Table Head */
+
+.account-table__head {
+  background-color: var(--color-bg-secondary);
+  border-bottom: 2px solid var(--color-border);
+}
+
+.account-table__header {
+  padding: 1rem;
+  text-align: left;
+  font-weight: 600;
+  color: var(--color-text-dark);
+  font-size: 0.85rem;
+  text-transform: uppercase;
+  letter-spacing: 0.5px;
+  white-space: nowrap;
+}
+
+.account-table__header--actions {
+  text-align: center;
+  width: 120px;
+}
+
+/* Table Body */
+
+.account-table__body {
+  display: table-row-group;
+}
+
+.account-table__row {
+  border-bottom: 1px solid var(--color-border);
+  transition: all var(--transition-fast);
+}
+
+.account-table__row:hover {
+  background-color: var(--color-bg-secondary);
+}
+
+.account-table__row:last-child {
+  border-bottom: none;
+}
+
+/* Table Cell */
+
+.account-table__cell {
+  padding: 1rem;
+  color: var(--color-text);
+  vertical-align: middle;
+}
+
+.account-table__cell--name {
+  font-weight: 600;
+}
+
+.account-table__cell--phone,
+.account-table__cell--email {
+  color: var(--color-primary);
+  text-decoration: none;
+}
+
+.account-table__cell--date {
+  font-size: 0.85rem;
+  color: var(--color-text-light);
+}
+
+.account-table__cell--actions {
+  text-align: center;
+  width: 120px;
+}
+
+/* Links */
+
+.account-table__link {
+  color: var(--color-primary);
+  text-decoration: none;
+  font-weight: 600;
+  transition: color var(--transition-fast);
+}
+
+.account-table__link:hover {
+  color: var(--color-primary-hover);
+  text-decoration: underline;
+}
+
+.account-table__phone-link,
+.account-table__email-link {
+  color: var(--color-primary);
+  text-decoration: none;
+  transition: color var(--transition-fast);
+  word-break: break-word;
+}
+
+.account-table__phone-link:hover,
+.account-table__email-link:hover {
+  color: var(--color-primary-hover);
+  text-decoration: underline;
+}
+
+/* Action Buttons */
+
+.account-table__actions {
+  display: flex;
+  gap: 0.5rem;
+  justify-content: center;
+  align-items: center;
+}
+
+.account-table__action-btn {
+  width: 32px;
+  height: 32px;
+  padding: 0;
+  border: none;
+  background-color: var(--color-primary-light);
+  border-radius: var(--radius-md);
+  cursor: pointer;
+  font-size: 1rem;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  transition: all var(--transition-fast);
+  color: var(--color-primary);
+}
+
+.account-table__action-btn:hover {
+  background-color: var(--color-primary);
+  color: white;
+  transform: scale(1.15);
+}
+
+.account-table__action-btn--view {
+  background-color: rgba(25, 118, 210, 0.1);
+  color: #1976d2;
+}
+
+.account-table__action-btn--view:hover {
+  background-color: #1976d2;
+  color: white;
+}
+
+.account-table__action-btn--edit {
+  background-color: rgba(245, 124, 0, 0.1);
+  color: #f57c00;
+}
+
+.account-table__action-btn--edit:hover {
+  background-color: #f57c00;
+  color: white;
+}
+
+.account-table__action-btn--delete {
+  background-color: rgba(211, 47, 47, 0.1);
+  color: var(--color-error);
+}
+
+.account-table__action-btn--delete:hover {
+  background-color: var(--color-error);
+  color: white;
+}
+
+/* Empty State */
+
+.account-table__empty {
+  padding: 3rem 2rem;
+  text-align: center;
+  background-color: var(--color-bg-secondary);
+}
+
+.account-table__empty-text {
+  margin: 0;
+  color: var(--color-text-light);
+  font-size: 1rem;
+}
+
+/* Responsive */
+
+@media (max-width: 1200px) {
+  .account-table {
+    font-size: 0.85rem;
+  }
+
+  .account-table__header,
+  .account-table__cell {
+    padding: 0.75rem;
+  }
+
+  .account-table__header {
+    font-size: 0.75rem;
+  }
+}
+
+@media (max-width: 768px) {
+  .account-table-container {
+    overflow-x: auto;
+  }
+
+  .account-table {
+    min-width: 1200px;
+    font-size: 0.8rem;
+  }
+
+  .account-table__header,
+  .account-table__cell {
+    padding: 0.65rem;
+  }
+
+  .account-table__header {
+    font-size: 0.7rem;
+  }
+
+  .account-table__action-btn {
+    width: 28px;
+    height: 28px;
+    font-size: 0.85rem;
+  }
+}

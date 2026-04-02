@@ -1,0 +1,85 @@
+/* Recent Activities Section */
+
+.recent-activities {
+  background-color: var(--color-bg);
+  border: 1px solid var(--color-border);
+  border-radius: var(--radius-lg);
+  overflow: hidden;
+  display: flex;
+  flex-direction: column;
+  height: 100%;
+}
+
+.recent-activities__header {
+  padding: 1.5rem;
+  border-bottom: 1px solid var(--color-border);
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 1rem;
+  flex-shrink: 0;
+}
+
+.recent-activities__title {
+  margin: 0;
+  font-size: 1.1rem;
+  font-weight: 700;
+  color: var(--color-text-dark);
+}
+
+.recent-activities__view-all {
+  color: var(--color-primary);
+  text-decoration: none;
+  font-size: 0.85rem;
+  font-weight: 600;
+  transition: color var(--transition-fast);
+  white-space: nowrap;
+}
+
+.recent-activities__view-all:hover {
+  color: var(--color-primary-hover);
+}
+
+/* Activities List */
+
+.recent-activities__list {
+  flex: 1;
+  overflow-y: auto;
+  display: flex;
+  flex-direction: column;
+}
+
+/* Scrollbar */
+
+.recent-activities__list::-webkit-scrollbar {
+  width: 6px;
+}
+
+.recent-activities__list::-webkit-scrollbar-track {
+  background: transparent;
+}
+
+.recent-activities__list::-webkit-scrollbar-thumb {
+  background: var(--color-border);
+  border-radius: 3px;
+}
+
+.recent-activities__list::-webkit-scrollbar-thumb:hover {
+  background: var(--color-primary);
+}
+
+/* Responsive */
+
+@media (max-width: 768px) {
+  .recent-activities__header {
+    padding: 1.25rem;
+  }
+
+  .recent-activities__title {
+    font-size: 1rem;
+  }
+
+  .recent-activities__view-all {
+    font-size: 0.8rem;
+  }
+}

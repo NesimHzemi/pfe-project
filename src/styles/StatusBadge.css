@@ -1,0 +1,30 @@
+/* Status Badge Component */
+
+.status-badge {
+  display: inline-block;
+  padding: 0.4rem 0.8rem;
+  border-radius: var(--radius-md);
+  font-size: 0.8rem;
+  font-weight: 600;
+  white-space: nowrap;
+}
+
+.status-badge--blue {
+  background-color: rgba(25, 118, 210, 0.1);
+  color: #1976d2;
+}
+
+.status-badge--yellow {
+  background-color: rgba(245, 124, 0, 0.1);
+  color: #f57c00;
+}
+
+.status-badge--green {
+  background-color: rgba(46, 125, 50, 0.1);
+  color: var(--color-success);
+}
+
+.status-badge--red {
+  background-color: rgba(211, 47, 47, 0.1);
+  color: var(--color-error);
+}

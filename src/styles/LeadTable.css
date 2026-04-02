@@ -1,0 +1,234 @@
+/* Lead Table Container */
+
+.lead-table-container {
+  background-color: var(--color-bg);
+  border: 1px solid var(--color-border);
+  border-radius: var(--radius-lg);
+  overflow: hidden;
+  box-shadow: var(--shadow-sm);
+}
+
+/* Lead Table */
+
+.lead-table {
+  width: 100%;
+  border-collapse: collapse;
+  font-size: 0.9rem;
+}
+
+/* Table Head */
+
+.lead-table__head {
+  background-color: var(--color-bg-secondary);
+  border-bottom: 2px solid var(--color-border);
+}
+
+.lead-table__header {
+  padding: 1rem;
+  text-align: left;
+  font-weight: 600;
+  color: var(--color-text-dark);
+  font-size: 0.85rem;
+  text-transform: uppercase;
+  letter-spacing: 0.5px;
+  white-space: nowrap;
+}
+
+.lead-table__header--actions {
+  text-align: center;
+  width: 120px;
+}
+
+/* Table Body */
+
+.lead-table__body {
+  display: table-row-group;
+}
+
+.lead-table__row {
+  border-bottom: 1px solid var(--color-border);
+  transition: all var(--transition-fast);
+}
+
+.lead-table__row:hover {
+  background-color: var(--color-bg-secondary);
+}
+
+.lead-table__row:last-child {
+  border-bottom: none;
+}
+
+/* Table Cell */
+
+.lead-table__cell {
+  padding: 1rem;
+  color: var(--color-text);
+  vertical-align: middle;
+}
+
+.lead-table__cell--name {
+  font-weight: 600;
+}
+
+.lead-table__cell--email {
+  color: var(--color-primary);
+  text-decoration: none;
+}
+
+.lead-table__cell--date {
+  font-size: 0.85rem;
+  color: var(--color-text-light);
+}
+
+.lead-table__cell--actions {
+  text-align: center;
+  width: 120px;
+}
+
+/* Links */
+
+.lead-table__link {
+  color: var(--color-primary);
+  text-decoration: none;
+  font-weight: 600;
+  transition: color var(--transition-fast);
+}
+
+.lead-table__link:hover {
+  color: var(--color-primary-hover);
+  text-decoration: underline;
+}
+
+.lead-table__email-link {
+  color: var(--color-primary);
+  text-decoration: none;
+  transition: color var(--transition-fast);
+  word-break: break-word;
+}
+
+.lead-table__email-link:hover {
+  color: var(--color-primary-hover);
+  text-decoration: underline;
+}
+
+/* Action Buttons */
+
+.lead-table__actions {
+  display: flex;
+  gap: 0.5rem;
+  justify-content: center;
+  align-items: center;
+}
+
+.lead-table__action-btn {
+  width: 32px;
+  height: 32px;
+  padding: 0;
+  border: none;
+  background-color: var(--color-primary-light);
+  border-radius: var(--radius-md);
+  cursor: pointer;
+  font-size: 1rem;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  transition: all var(--transition-fast);
+  color: var(--color-primary);
+}
+
+.lead-table__action-btn:hover {
+  background-color: var(--color-primary);
+  color: white;
+  transform: scale(1.15);
+}
+
+.lead-table__action-btn--view {
+  background-color: rgba(25, 118, 210, 0.1);
+  color: #1976d2;
+}
+
+.lead-table__action-btn--view:hover {
+  background-color: #1976d2;
+  color: white;
+}
+
+.lead-table__action-btn--edit {
+  background-color: rgba(245, 124, 0, 0.1);
+  color: #f57c00;
+}
+
+.lead-table__action-btn--edit:hover {
+  background-color: #f57c00;
+  color: white;
+}
+
+.lead-table__action-btn--delete {
+  background-color: rgba(211, 47, 47, 0.1);
+  color: var(--color-error);
+}
+
+.lead-table__action-btn--delete:hover {
+  background-color: var(--color-error);
+  color: white;
+}
+
+/* Empty State */
+
+.lead-table__empty {
+  padding: 3rem 2rem;
+  text-align: center;
+  background-color: var(--color-bg-secondary);
+}
+
+.lead-table__empty-text {
+  margin: 0;
+  color: var(--color-text-light);
+  font-size: 1rem;
+}
+
+/* Responsive */
+
+@media (max-width: 1200px) {
+  .lead-table {
+    font-size: 0.85rem;
+  }
+
+  .lead-table__header,
+  .lead-table__cell {
+    padding: 0.75rem;
+  }
+
+  .lead-table__header {
+    font-size: 0.75rem;
+  }
+
+  .lead-table__cell--email {
+    font-size: 0.85rem;
+  }
+}
+
+@media (max-width: 768px) {
+  .lead-table-container {
+    overflow-x: auto;
+  }
+
+  .lead-table {
+    min-width: 900px;
+    font-size: 0.8rem;
+  }
+
+  .lead-table__header,
+  .lead-table__cell {
+    padding: 0.65rem;
+  }
+
+  .lead-table__header {
+    font-size: 0.7rem;
+  }
+
+  .lead-table__action-btn {
+    width: 28px;
+    height: 28px;
+    font-size: 0.85rem;
+  }
+}

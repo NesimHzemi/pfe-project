@@ -1,0 +1,35 @@
+/* Main Layout Structure */
+
+.app-layout {
+  display: flex;
+  height: 100vh;
+  width: 100%;
+  background-color: var(--color-bg);
+}
+
+.app-main {
+  flex: 1;
+  display: flex;
+  flex-direction: column;
+  min-width: 0;
+  background-color: var(--color-bg);
+}
+
+.app-content {
+  flex: 1;
+  overflow-y: auto;
+  overflow-x: hidden;
+  background-color: var(--color-bg-secondary);
+  padding: 2rem;
+}
+
+/* Responsive */
+@media (max-width: 768px) {
+  .app-layout {
+    flex-direction: column;
+  }
+
+  .app-content {
+    padding: 1.5rem 1rem;
+  }
+}
